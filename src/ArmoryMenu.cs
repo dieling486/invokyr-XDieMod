@@ -39,7 +39,7 @@ namespace InvokyrHostArmory
             }
             _rowsBuilt = true;
 
-            Rows.Add(new MenuRow { Header = "Spawn Weapons (Host -> Everyone)" });
+            Rows.Add(new MenuRow { Header = "Spawn Items (Host -> Everyone)" });
             Rows.Add(new MenuRow
             {
                 GetLabel = () => $"Spawn Hunter Gun   [x{_quantity}]",
@@ -61,6 +61,11 @@ namespace InvokyrHostArmory
             {
                 GetLabel = () => "Drop Kit at Each Player (1 Gun + 1 Flamethrower each)",
                 OnActivate = () => Say(WeaponSpawner.DropKitAtEachPlayer())
+            });
+            Rows.Add(new MenuRow
+            {
+                GetLabel = () => "Random Dice   (Drop & Roll)",
+                OnActivate = () => Say(DiceSpawner.RollRandom())
             });
 
             Rows.Add(new MenuRow { Header = "Ammo Settings (Host Authoritative)" });

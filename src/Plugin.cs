@@ -11,7 +11,7 @@ namespace InvokyrHostArmory
     {
         public const string PluginGuid = "com.custom.invokyr.hostarmory";
         public const string PluginName = "InvokyrHostArmory";
-        public const string PluginVersion = "1.0.0";
+        public const string PluginVersion = "1.3.0";
 
         internal static ManualLogSource Logger;
 
